@@ -1,10 +1,10 @@
 # Four Winner-Takes-All One-Liner Bounties (`bounty-contributed-daily-20261201-1600`)
 
-[![make.fun](https://make.fun/badge/bounty/bounty-contributed-daily-20261201-1600.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600)
-[![Prize pool](https://make.fun/badge/prize/bounty-contributed-daily-20261201-1600.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600)
-[![Status](https://make.fun/badge/status/bounty-contributed-daily-20261201-1600.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600)
+[![make.fun · bounty-contributed-daily-20261201-1600](https://make.fun/badge/bounty-contributed-daily-20261201-1600.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261201-1600)
+[![rank](https://make.fun/badge/bounty-contributed-daily-20261201-1600/0xb3e689/bounty-contributed-daily-20261201-1600/rank.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261201-1600)
+[![reward](https://make.fun/badge/bounty-contributed-daily-20261201-1600/0xb3e689/bounty-contributed-daily-20261201-1600/reward.svg)](https://make.fun/bounty/bounty-contributed-daily-20261201-1600?utm_source=github&utm_medium=readme&utm_campaign=bounty-contributed-daily-20261201-1600)
 
-Entry for [make.fun `bounty-contributed-daily-20261201-1600`](https://make.fun/bounty/bounty-contributed-daily-20261201-1600) declaring four low-friction, winner-takes-all one-liner bounties ($2 base prize each, $0.40 entry fee, 15% creator share so 85% of every fee grows the winner's pot).
+Entry for [make.fun `bounty-contributed-daily-20261201-1600`](https://make.fun/bounty/bounty-contributed-daily-20261201-1600) declaring four low-friction, winner-takes-all one-liner bounties ($2 base prize each, $0.40 entry fee, 15% creator share so 85% of every fee grows the winner's pot). Join make.fun via [referral link](https://make.fun/r/93p1fwth).
 
 ## Declared Bounties
 
